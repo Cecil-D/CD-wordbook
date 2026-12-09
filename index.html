@@ -108,33 +108,114 @@
   .mtxt{font-size:10px;color:var(--mut);margin-top:3px;white-space:nowrap}
   .mtxt.full{color:var(--ok);font-weight:600}
   details.usage{margin-top:18px}
+  /* ===== 方案 B：工具条风格 ===== */
+  .i{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .wrap{max-width:1000px}
+  header{display:flex;align-items:center;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:9px}
+  .brand .mark{width:26px;height:26px;border-radius:7px;background:var(--ink);color:var(--card);display:inline-flex;align-items:center;justify-content:center}
+  .brand .mark .i{width:15px;height:15px}
+  .stat{font-size:13px;line-height:1.6;color:var(--ink)}
+  .right.stat,.toolbar .stat{font-size:12px;color:var(--mut)}
+  .themeBtn{border-radius:50%;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center}
+  .tabs{border-bottom:0;gap:6px;margin:16px 0 20px;padding-bottom:0}
+  .tabs button{padding:7px 12px;border-radius:8px;border-bottom:0;color:var(--mut);display:inline-flex;align-items:center;gap:6px;margin-right:0}
+  .tabs button:hover{background:var(--soft)}
+  .tabs button.active{background:var(--ink);color:var(--card);font-weight:500;border-bottom:0}
+  .tabgap{width:18px}
+  .badge{background:var(--soft);color:var(--mut)}
+  .tabs button.active .badge{background:rgba(255,255,255,.18);color:var(--card)}
+  .card{border-radius:12px}
+  .seg{display:inline-flex;background:var(--soft);border-radius:9px;padding:3px;border:0}
+  .seg button{display:inline-flex;align-items:center;gap:6px;border:0;background:none;font:inherit;font-size:13px;color:var(--mut);padding:5px 11px;border-radius:7px;cursor:pointer}
+  .seg button.on{background:var(--card);color:var(--ink);font-weight:500;box-shadow:0 1px 2px rgba(17,24,39,.08)}
+  .btn{display:inline-flex;align-items:center;gap:6px;border-radius:8px;padding:7px 12px}
+  .btn .i{width:14px;height:14px;opacity:.85}
+  .btn.dark{padding:8px 16px;font-weight:500}
+  .btn.ghost{border:0;background:none;color:var(--mut);padding:6px 8px;border-radius:7px}
+  .btn.ghost:hover{background:var(--soft);color:var(--ink)}
+  .tbtn{display:inline-flex;align-items:center;gap:6px;border:0;background:none;color:var(--mut);font:inherit;font-size:12.5px;padding:6px 9px;border-radius:7px;cursor:pointer}
+  .tbtn:hover{background:var(--soft);color:var(--ink)}
+  .toolbar{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:14px;border-top:1px solid var(--bd);padding-top:12px}
+  .toolbar .sep{width:1px;height:16px;background:var(--bd);margin:0 6px}
+  .fieldhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+  .label{font-size:12px;color:var(--mut);display:inline-flex;align-items:center;gap:6px}
+  .chips{gap:4px;margin:0 0 10px}
+  .chip{display:inline-flex;align-items:center;gap:5px;border:0;background:none;border-radius:7px;padding:5px 10px;font-size:12.5px;color:var(--mut)}
+  .chip:hover{background:var(--soft)}
+  .chip.on{background:var(--soft);color:var(--ink);font-weight:500;border:0}
+  .chip b{font-weight:500;color:var(--mut);font-size:11px}
+  .chip.on b{color:var(--ink)}
+  .listhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+  table{margin-top:6px}
+  th{font-size:11px;letter-spacing:.04em;padding:8px 6px}
+  td{padding:12px 6px;border-bottom:1px solid var(--soft)}
+  tbody tr:hover{background:var(--soft2)}
+  .word{font-weight:600}
+  .badge-n{display:inline-block;min-width:22px;text-align:center;background:var(--soft);color:var(--ink);border-radius:999px;padding:1px 8px;font-size:11.5px;font-weight:500}
+  .del{border:0;background:none;color:var(--mut);padding:4px;border-radius:6px;cursor:pointer}
+  .del:hover{background:var(--soft);color:var(--ink)}
+  .dots{display:inline-flex;gap:2px;align-items:center}
+  .dots i{width:5px;height:5px;border-radius:50%;background:var(--bd)}
+  .dots i.on{background:var(--ok)}
+  .due{font-size:10px;color:var(--mut);margin-top:3px}
+  .pill{display:inline-block;font-size:11px;border:1px solid var(--bd);border-radius:999px;padding:1px 8px;color:var(--mut);background:var(--card);white-space:nowrap}
+  .pill.done{border-color:var(--ok);color:var(--ok)}
+  .lv{display:inline-block;border:1px solid var(--bd);border-radius:5px;padding:0 5px;font-size:10px;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .lvtags{display:inline-flex;flex-direction:column;gap:2px;align-items:flex-start;margin-right:8px}
+  .wcell{display:inline-flex;align-items:center}
+  .ipa{color:var(--mut);border-bottom-color:transparent}
+  .ipa:hover{color:var(--ink);border-bottom-color:var(--bd)}
+  .mini{border:1px solid var(--bd);color:var(--ink);background:var(--card)}
+  input[type=checkbox]{accent-color:var(--ink)}
+  #bankTableWrap select[data-edit]{border:0;background:transparent;padding:1px 16px 1px 2px;appearance:none;font-size:13px;color:var(--ink);border-radius:4px;cursor:pointer}
+  #bankTableWrap select[data-edit]:hover{background:var(--soft)}
+  .filterbtn{display:inline-flex;align-items:center;gap:5px;border:0;background:none;color:var(--mut);font:inherit;font-size:12px;padding:4px 7px;border-radius:6px;cursor:pointer}
+  .filterbtn:hover{background:var(--soft);color:var(--ink)}
+  .notice{margin-top:12px;padding:8px 10px;border-radius:8px;background:var(--soft2);border:1px solid var(--soft);color:var(--mut);font-size:12px;display:flex;gap:6px;align-items:center}
+  .qzone{padding:22px 8px 4px;text-align:center}
+  .playbtn{width:66px;height:66px;border-radius:50%;border:0;background:var(--ink);color:var(--card);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(17,24,39,.14)}
+  .playbtn .i{width:26px;height:26px;stroke-width:1.7}
+  .playlabel{margin-top:10px;font-size:13px;color:var(--ink);font-weight:500;display:flex;align-items:center;justify-content:center;gap:6px}
+  .playhint{margin-top:2px;font-size:12px;color:var(--mut)}
+  input.big{font:22px/1.4 Consolas,Menlo,monospace;letter-spacing:.06em;padding:11px 14px;border-radius:9px;margin-top:2px}
+  input.big::placeholder{font-size:15px;letter-spacing:0;font-family:inherit;color:var(--mut)}
+  .keyrow{margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .feedback{border:0;background:none;text-align:left}
+  .q-word{font-size:36px}
+  .feedback.ok,.feedback.bad{background:var(--soft2);border:1px solid var(--soft);border-radius:9px;padding:12px 14px;margin-top:16px}
+  .fbline{display:flex;align-items:center;gap:6px;font-size:13px}
+  .fbword{font-size:22px;font-weight:600;letter-spacing:.3px;margin-top:4px}
+  .feedback .kbd{background:var(--card)}
+  details.usage summary{display:flex;align-items:center;gap:6px}
   @media(max-width:600px){ .q-word{font-size:31px} .wrap{padding:16px 12px 60px} }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="row" style="align-items:center">
+    <div class="brand">
+      <span class="mark"><svg class="i" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20"/></svg></span>
       <h1>生词簿</h1>
-      <span class="right"></span>
-      <button class="themeBtn" id="btnTheme" title="主题：跟随系统">◐</button>
     </div>
-    <nav class="tabs">
-      <button data-tab="bank" class="active" title="管理词库、导入单词、查看掌握度">词库</button>
-      <button data-tab="wrong" title="查看错词、重练错题、导出错题">错题本 <span id="wrongBadge" class="badge">0</span></button>
-      <span class="tabgap"></span>
-      <button data-tab="recall" title="认中文意思即可，不考拼写">形-意</button>
-      <button data-tab="spell" title="听音或看中文，要求拼写正确">音-形</button>
-    </nav>
+    <button class="themeBtn" id="btnTheme" title="主题：跟随系统"></button>
   </header>
+  <nav class="tabs">
+      <button data-tab="bank" class="active" title="管理词库、导入单词、查看掌握度"><svg class="i" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20"/></svg>词库</button>
+      <button data-tab="wrong" title="查看错词、重练错题、导出错题"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/></svg>错题本 <span id="wrongBadge" class="badge">0</span></button>
+      <span class="tabgap"></span>
+      <button data-tab="recall" title="认中文意思即可，不考拼写"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5 11 15l4.5-5"/></svg>形-意</button>
+      <button data-tab="spell" title="听音或看中文，要求拼写正确"><svg class="i" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>音-形</button>
+  </nav>
 
   <!-- ============ 词库 ============ -->
   <section id="tab-bank">
     <div class="card">
-      <div class="row" style="justify-content:flex-end;margin-bottom:8px">
-        <span class="row" style="gap:0;border:1px solid var(--bd);border-radius:8px;overflow:hidden">
-          <button class="btn" id="modeAuto" style="border:0;border-radius:0">自动识别</button>
-          <button class="btn" id="modeSpellOnly" style="border:0;border-radius:0;border-left:1px solid var(--bd)">仅音形</button>
+      <div class="fieldhead">
+        <span class="label"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>粘贴生词</span>
+        <span class="seg">
+          <button id="modeAuto" class="on"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>自动识别</button>
+          <button id="modeSpellOnly"><svg class="i" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>仅音形</button>
         </span>
       </div>
       <div class="bankEdit">
@@ -149,16 +230,16 @@
         <span class="hint" id="bothHint" style="display:none">此模式下不适用</span>
         <span class="right"></span>
         <span class="prog" id="importProg" style="display:none"><span class="bar"><i id="importBar"></i></span><span id="importProgTxt"></span></span>
-        <button class="btn dark" id="btnImport">导入</button>
+        <button class="btn dark" id="btnImport"><svg class="i" viewBox="0 0 24 24"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 20h16"/></svg>导入</button>
       </div>
-      <div class="row" style="margin-top:12px">
-        <button class="btn" id="btnExport">导出 CSV</button>
-        <button class="btn" id="btnClear">清空</button>
-        <span class="right"></span>
-        <button class="btn" id="btnOrganize">整理词库</button>
-        <button class="btn" id="btnReport">最近记录</button>
-        <button class="btn" id="btnAISet">API 设置</button>
-        <span class="hint" id="bankStat"></span>
+      <div class="toolbar">
+        <button class="tbtn" id="btnExport"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>导出 CSV</button>
+        <button class="tbtn" id="btnClear"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V5h6v2"/><path d="M6 7l1 13h10l1-13"/></svg>清空</button>
+        <span class="sep"></span>
+        <button class="tbtn" id="btnOrganize"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l6-1 9-9a2 2 0 0 0-3-3l-9 9z"/><path d="M13 7l3 3"/></svg>整理词库</button>
+        <button class="tbtn" id="btnReport"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>最近记录</button>
+        <button class="tbtn" id="btnAISet"><svg class="i" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l7-7 3 3-7 7"/></svg>API 设置</button>
+        <span class="right hint" id="bankStat"></span>
       </div>
       <div id="aiPanel" style="display:none;margin-top:12px;padding:12px;background:var(--soft2);border:1px solid var(--bd);border-radius:8px">
         <div class="hint" style="margin-bottom:8px">让模型补全词性、释义、分类，或按方言核对拼写。密钥只保存在这台电脑的浏览器里，不上传到别处。</div>
@@ -169,8 +250,9 @@
           <button class="btn dark" id="btnAISave">保存</button>
           <span class="hint" id="aiStat"></span>
         </div>
-        <div style="margin-top:10px;padding:8px 10px;border-radius:8px;background:var(--warn-bg);color:var(--warn-ink);font-size:12px;line-height:1.6">
-          ⚠ 千万别删除 Cookies 和这个页面的浏览器数据——你的生词本、复习进度就保存在这些数据里，删了会一起丢失。
+        <div style="margin-top:10px;padding:8px 10px;border-radius:8px;background:var(--warn-bg);color:var(--warn-ink);font-size:12px;line-height:1.6;display:flex;gap:6px;align-items:flex-start">
+          <svg class="i" viewBox="0 0 24 24" style="margin-top:2px"><path d="M12 3 3 20h18z"/><path d="M12 9v5M12 17h.01"/></svg>
+          <span>千万别删除 Cookies 和这个页面的浏览器数据——你的生词本、复习进度就保存在这些数据里，删了会一起丢失。</span>
         </div>
         <div style="margin-top:14px;border-top:1px solid var(--bd);padding-top:12px">
           <div class="hint" style="margin-bottom:8px">词典 API：默认用内置免费词典（dictionaryapi.dev）。换有道等需要先有一个允许浏览器跨域的转发地址。</div>
@@ -202,7 +284,7 @@
         </div>
       </div>
       <details class="usage">
-        <summary>使用说明 / 格式</summary>
+        <summary><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>使用说明 / 格式</summary>
         <div class="hint" style="line-height:1.9">
           一行一个单词就行，例如 <code>vinegar</code>；中文可以不写。<br>
           配置 API 后会自动补全释义、词性和分类；没配则原样导入。<br>
@@ -212,46 +294,53 @@
       </details>
     </div>
     <div class="card">
-      <div class="chips" id="bankChips"></div>
+      <div class="listhead">
+        <div class="chips" id="bankChips"></div>
+        <button class="filterbtn" id="bankMasteryBtn">按熟练程度筛选</button>
+      </div>
       <div id="bankTableWrap"></div>
     </div>
   </section>
 
   <!-- ============ 形-意 ============ -->
   <section id="tab-recall" hidden>
-    <div class="row" style="margin-bottom:12px">
-      <span class="hint">范围</span>
+    <div class="row" style="margin-bottom:14px">
+      <span class="label">范围</span>
       <select id="recallCat"></select>
       <span class="chip" id="recallWrongOnly" style="display:none">仅错题 ×</span>
       <label class="hint" style="display:inline-flex;align-items:center;gap:4px;margin-left:6px"><input type="checkbox" id="autoRead"> 自动朗读</label>
-      <span class="right hint" id="recallStat"></span>
+      <span class="right stat" id="recallStat"></span>
     </div>
     <div class="card" id="recallCard"></div>
   </section>
 
   <!-- ============ 音-形 ============ -->
   <section id="tab-spell" hidden>
-    <div class="row" style="margin-bottom:12px">
-      <span class="hint">范围</span>
+    <div class="row" style="margin-bottom:14px">
+      <span class="label">范围</span>
       <select id="spellCat"></select>
-      <span class="row" style="gap:0;border:1px solid var(--bd);border-radius:8px;overflow:hidden">
-        <button class="btn" id="modeListen" style="border:0;border-radius:0">听音拼写</button>
-        <button class="btn" id="modeChinese" style="border:0;border-radius:0;border-left:1px solid var(--bd)">看中文拼写</button>
+      <span class="seg" style="margin-left:8px">
+        <button id="modeListen" class="on"><svg class="i" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>听音拼写</button>
+        <button id="modeChinese"><svg class="i" viewBox="0 0 24 24"><path d="M5 5h14v14H5z"/><path d="M8 9h8M8 12h5"/></svg>看中文拼写</button>
       </span>
       <span class="chip" id="spellWrongOnly" style="display:none">仅错题 ×</span>
-      <span class="right hint" id="spellStat"></span>
+      <span class="right stat" id="spellStat"></span>
     </div>
     <div class="card" id="spellCard"></div>
   </section>
 
   <!-- ============ 错题本 ============ -->
   <section id="tab-wrong" hidden>
-    <div class="row" style="margin-bottom:12px">
-      <button class="btn dark" id="btnRetryR">重练形意错题</button>
-      <button class="btn dark" id="btnRetryS">重练音形错题</button>
-      <button class="btn" id="btnExportWrong">导出错题 CSV</button>
-      <button class="btn" id="btnClearWrong">清空错题本</button>
-      <span class="right hint" id="wrongStat"></span>
+    <div class="card">
+      <div class="row">
+        <button class="btn dark" id="btnRetryR"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>重练形意错题</button>
+        <button class="btn dark" id="btnRetryS"><svg class="i" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>重练音形错题</button>
+        <span class="right"></span>
+        <button class="btn ghost" id="btnExportWrong"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>导出错题 CSV</button>
+        <button class="btn ghost" id="btnClearWrong"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V5h6v2"/><path d="M6 7l1 13h10l1-13"/></svg>清空错题本</button>
+      </div>
+      <div class="notice"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>重练按错误次数从多到少，共两遍；不计入复习进度</div>
+      <div class="row" style="margin-top:10px"><span class="stat" id="wrongStat"></span></div>
     </div>
     <div class="card" id="wrongWrap"></div>
   </section>
@@ -1280,14 +1369,23 @@ function conflictBanner(flagged){
 }
 
 let bankFilter = '';
+let bankMastery = 'all';
+function bankMasteryState(w){
+  const levels = [];
+  if (w.r) levels.push(Math.min(w.rl || 0, 5));
+  if (w.s) levels.push(Math.min(w.sl || 0, 5));
+  if (!levels.length) return 'none';
+  return levels.every(v => v >= 5) ? 'done' : 'undone';
+}
 function masteryCellHtml(w, mode){
   const on = mode === 'r' ? w.r : w.s;
   const lvl = lvlOf(w, mode);
-  if (!on) return '<div class="mbar off"><i style="width:0"></i></div><div class="mtxt">未加入</div>';
-  if (lvl >= 5) return '<div class="mbar"><i style="width:100%"></i></div><div class="mtxt full">已掌握</div>';
-  const pct = Math.round(lvl / 5 * 100);
+  if (!on) return '<span class="pill">未加入</span>';
+  if (lvl >= 5) return '<span class="pill done">已掌握</span>';
+  let dots = '';
+  for (let i = 0; i < 5; i++) dots += '<i class="' + (i < lvl ? 'on' : '') + '"></i>';
   const due = dueOf(w, mode);
-  return '<div class="mbar"><i style="width:' + pct + '%"></i></div><div class="mtxt">' + lvl + '/5' + (due ? ' · ' + due.slice(5) : '') + '</div>';
+  return '<div class="dots">' + dots + '</div><div class="due">' + (due ? due.slice(5) : '') + '</div>';
 }
 function masteryTitle(w, mode){
   const name = mode === 'r' ? '形意' : '音形';
@@ -1307,12 +1405,19 @@ function renderBank(){  const nR = S.words.filter(w => w.r).length;
   for (const w of S.words) counts[w.cat] = (counts[w.cat] || 0) + 1;
   const chips = ['', ...CATS.filter(c => counts[c])];
   $('#bankChips').innerHTML = chips.map(c => {
-    const label = c === '' ? ('全部 ' + S.words.length) : (c + ' ' + counts[c]);
-    return '<button class="chip' + ((bankFilter === c) ? ' on' : '') + '" data-cat="' + esc(c) + '">' + esc(label) + '</button>';
+    const label = c === '' ? '全部' : c;
+    const n = c === '' ? S.words.length : counts[c];
+    return '<button class="chip' + ((bankFilter === c) ? ' on' : '') + '" data-cat="' + esc(c) + '">' + esc(label) + ' <b>' + n + '</b></button>';
   }).join('');
   $$('#bankChips .chip').forEach(ch => ch.addEventListener('click', () => { bankFilter = ch.dataset.cat; renderBank(); }));
 
-  const list = S.words.filter(w => !bankFilter || w.cat === bankFilter);
+  const list = S.words.filter(w => !bankFilter || w.cat === bankFilter)
+                       .filter(w => bankMastery === 'all' || bankMasteryState(w) === bankMastery);
+  const mb = $('#bankMasteryBtn');
+  if (mb){
+    const label = bankMastery === 'all' ? '按熟练程度筛选' : (bankMastery === 'undone' ? '按熟练程度筛选 · 未掌握' : '按熟练程度筛选 · 已掌握');
+    mb.innerHTML = ICON_FILTER + label;
+  }
   if (!S.words.length){
     $('#bankTableWrap').innerHTML = '<div class="empty">还没有词。把词粘到上面的输入框，点「导入」。</div>';
     return;
@@ -1331,21 +1436,20 @@ function renderBank(){  const nR = S.words.filter(w => w.r).length;
       + '<span class="hint">（只改当前筛选出来的词）</span></div>';
   }
   let html = conflictBanner(S.words.filter(w => w.flag)) + bulk
-    + '<div class="hint" style="margin-bottom:6px">最后两列：单击 = 标记完全掌握（移出错题本）· 双击 = 清零重学</div>'
     + '<table><thead><tr><th style="width:18%">单词</th><th style="width:13%">音标</th><th style="width:7%">词性</th><th style="width:22%">中文</th><th style="width:17%">场景</th><th style="width:10%">形意</th><th style="width:10%">音形</th><th style="width:3%"></th></tr></thead><tbody>';
   for (const w of list){
     html += '<tr>'
-      + '<td><strong>' + esc(w.w) + '</strong></td>'
+      + '<td><span class="word">' + esc(w.w) + '</span></td>'
       + '<td>' + ipaHtml(w) + '</td>'
       + '<td class="muted">' + esc(w.pos || '—') + '</td>'
       + '<td><span class="m-edit" contenteditable="true" data-m="' + w.id + '" title="点击可直接改释义">' + (w.m ? esc(w.m) : '（无）') + '</span>' + aiBadge(w)
       + (w.orig && w.orig !== w.m ? '<div class="muted" style="font-size:11.5px;margin-top:3px">原：' + esc(w.orig) + '</div>' : '')
-      + (w.flag ? '<div style="color:var(--warn-ink);font-size:12px;margin-top:3px">⚠ 待确认 · 词典：' + esc(w.d || '') + '</div>' : '')
+      + (w.flag ? '<div style="color:var(--warn-ink);font-size:12px;margin-top:3px;display:flex;gap:4px;align-items:center"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 3 20h18z"/><path d="M12 9v5M12 17h.01"/></svg><span>待确认 · 词典：' + esc(w.d || '') + '</span></div>' : '')
       + '</td>'
       + '<td><select data-edit="' + w.id + '">' + optsFor(w.cat) + '</select></td>'
       + '<td class="mcell" data-mastery="' + w.id + ':r" title="' + esc(masteryTitle(w, 'r')) + '">' + masteryCellHtml(w, 'r') + '</td>'
       + '<td class="mcell" data-mastery="' + w.id + ':s" title="' + esc(masteryTitle(w, 's')) + '">' + masteryCellHtml(w, 's') + '</td>'
-      + '<td><button class="btn" style="padding:3px 8px;font-size:12px" data-del="' + w.id + '">删</button></td>'
+      + '<td><button class="del" data-del="' + w.id + '" title="删除">' + ICON_TRASH + '</button></td>'
       + '</tr>';
   }
   html += '</tbody></table>';
@@ -1423,6 +1527,8 @@ function recordAnswer(correct){
 }
 function recordError(w, mode){
   const m = mode === 's' ? 's' : (mode === 'b' ? 'b' : 'r');
+  if (m === 'r' || m === 'b'){ if ((w.rl || 0) >= 5){ w.rl = 0; w.rd = todayStr(); } }
+  if (m === 's' || m === 'b'){ if ((w.sl || 0) >= 5){ w.sl = 0; w.sd = todayStr(); } }
   if (!S.errors[w.id]) S.errors[w.id] = { count: 0, at: 0, r: 0, s: 0 };
   const e = S.errors[w.id];
   if (e.r === undefined) e.r = 0;
@@ -1792,10 +1898,12 @@ function playAnswerAudio(w, isWrong, onFinish){
   const p = a.play();
   if (p && p.catch) p.catch(() => fallback());
 }
-function wordCardHtml(w){
+function wordCardHtml(w, noWord){
+  const ip = ipaOf(w);
+  const ipa = ip ? '<span class="ipa" data-say="' + w.id + '" title="点击发音">' + ICON_WAVE + ' ' + esc(ip.v) + '</span>' : '';
   return '<div class="wordinfo">'
-    + '<div class="wi-word">' + esc(w.w) + ' <span class="ipa" data-say="' + w.id + '" title="点击发音">🔊 ' + (ipaOf(w) ? esc(ipaOf(w).v) : '') + '</span></div>'
-    + '<div class="meta" style="margin-top:4px"><span class="tag pos">' + esc(w.pos || '词性未填') + '</span><span class="tag">' + esc(w.cat) + '</span></div>'
+    + (noWord ? '' : '<div class="wi-word">' + esc(w.w) + ' ' + ipa + '</div>')
+    + '<div class="meta" style="margin-top:' + (noWord ? '0' : '4px') + '"><span class="tag pos">' + esc(w.pos || '词性未填') + '</span><span class="tag">' + esc(w.cat) + '</span>' + (noWord ? ipa : '') + '</div>'
     + '<div class="wi-m">' + esc(w.m || '（无释义）') + aiBadge(w) + '</div>'
     + '</div>';
 }
@@ -1827,6 +1935,9 @@ function distractorMeanings(correct, cat, n){
    ======================================================================== */
 const recall = { cur: null, opts: [], answered: false, wrongOnly: false, retry: [], retryJust: {}, count: {}, free: null, timer: null, practice: null, firstTry: false, audioEl: null, playState: null };
 
+function spellMetaHtml(w){
+  return '<div class="meta" style="margin-top:6px;justify-content:flex-start"><span class="tag pos">' + esc(w.pos || '词性未填') + '</span><span class="tag">' + esc(w.cat) + '</span>' + ipaHtml(w) + '</div>';
+}
 function newRecall(keep){
   stopAnswerAudio();
   clearTimeout(recall.timer); recall.timer = null;
@@ -1957,7 +2068,7 @@ function answerRecall(i, skipped){
   const fb = $('#recallFb');
   if (ok){
     fb.className = 'feedback ok';
-    fb.innerHTML = '✓ 正确' + wordCardHtml(w)
+    fb.innerHTML = '<div class="fbline" style="color:var(--ok)">' + ICON_CHECK + ' 正确</div>' + wordCardHtml(w, true)
       + '<div class="hintline">朗读结束后自动进入下一个（最长 5 秒，按回车可提前）</div>';
     removeRetry(recall, w.id);
     clearTimeout(recall.timer);
@@ -1968,9 +2079,9 @@ function answerRecall(i, skipped){
     queueRetry(recall, w.id);
     const n = S.errors[w.id] ? S.errors[w.id].count : 1;
     fb.className = 'feedback bad';
-    fb.innerHTML = (skipped ? '✗ 已标记为「完全不会」 · 正确答案：' : '✗ 错了 · 正确答案：')
-      + '<strong>' + esc(correctText) + '</strong>'
-      + wordCardHtml(w)
+    fb.innerHTML = '<div class="fbline" style="color:var(--bad)">' + ICON_X + (skipped ? ' 已标记为「完全不会」 · 正确答案：' : ' 错了 · 正确答案：') + '</div>'
+      + '<div class="fbword">' + esc(correctText) + '</div>'
+      + wordCardHtml(w, true)
       + '<div class="hintline">这是您第 ' + n + ' 次错误，已记录错题本 · 按回车开始下一个</div>';
   }
   if (autoReadOn()){
@@ -1993,8 +2104,8 @@ function spellTimerClear(){ if (spell.timer){ clearTimeout(spell.timer); spell.t
 
 function setSpellMode(m){
   spell.mode = m;
-  $('#modeListen').classList.toggle('dark', m === 'listen');
-  $('#modeChinese').classList.toggle('dark', m === 'chinese');
+  $('#modeListen').classList.toggle('on', m === 'listen');
+  $('#modeChinese').classList.toggle('on', m === 'chinese');
   newSpell(true);
 }
 
@@ -2083,23 +2194,32 @@ function newSpell(keep){
   spell.cur = w; spell.answered = false;
   spell.isRetry = spell.retry.indexOf(w.id) >= 0 && !!(spell.retryJust && spell.retryJust[w.id]);
 
-  let html = '<div class="row" style="gap:10px;align-items:center">';
+  const metaTags = '<span class="tag pos">' + esc(w.pos || '词性未填') + '</span><span class="tag">' + esc(w.cat) + '</span>'
+    + (spell.isRetry ? '<span class="tag" style="background:var(--warn-bg);color:var(--warn-ink)">补考</span>' : '');
+  const inputHtml = '<input class="big" type="text" id="spellInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'
+    + (spell.mode === 'listen' ? '听到的拼写，回车判题' : '拼写这个单词') + '">';
+  const keys = '<button class="btn dark" id="spellCheck">' + ICON_CHECK + '检查 <span class="kbd">Enter</span></button>'
+    + (spell.mode === 'listen' ? '<button class="btn" id="spellReplay">' + ICON_WAVE + '重听 <span class="kbd">Tab</span></button>' : '')
+    + '<button class="btn" id="spellSkip">' + ICON_X + '标记完全不会 <span class="kbd">Esc</span></button>';
+  let html = '';
   if (spell.mode === 'listen'){
-    html += '<button class="btn dark speak" id="spellPlay">🔊 播放发音</button>';
-    html += '<span class="hint">听不清可以再点一次</span>';
+    html += '<div class="qzone">'
+      + '<button class="playbtn" id="spellPlay" title="播放发音">' + ICON_WAVE + '</button>'
+      + '<div class="playlabel">播放发音</div>'
+      + '<div class="playhint">听不清可以再点一次，或按 <span class="kbd">Tab</span></div>'
+      + '<div style="margin-top:18px;text-align:left">' + inputHtml + '</div>'
+      + '<div class="keyrow">' + keys + '</div>'
+      + '<div class="feedback" id="spellFb"></div>'
+      + '</div>';
   } else {
-    html += '<div style="font-size:24px;font-weight:600">' + esc(briefOf(w)) + '</div>';
+    html += '<div class="qzone" style="text-align:left">'
+      + '<div style="font-size:26px;font-weight:600;letter-spacing:.2px">' + esc(briefOf(w)) + '</div>'
+      + '<div class="meta" style="margin-top:8px">' + metaTags + '<span class="muted small">输入英文并回车</span></div>'
+      + '<div style="margin-top:16px">' + inputHtml + '</div>'
+      + '<div class="keyrow">' + keys + '</div>'
+      + '<div class="feedback" id="spellFb"></div>'
+      + '</div>';
   }
-  html += '</div>';
-  html += '<div class="meta" style="margin-top:12px"><span class="tag pos">' + esc(w.pos || '词性未填') + '</span><span class="tag">' + esc(w.cat) + '</span>';
-  if (spell.isRetry) html += '<span class="tag" style="background:var(--warn-bg);color:var(--warn-ink)">补考</span>';
-  if (spell.mode === 'listen' && w.m) html += '<span class="muted small">（先别想中文，靠耳朵拼）</span>';
-  html += '</div>';
-  html += '<div style="margin-top:16px"><input type="text" id="spellInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="按听到/想到的拼写，回车判题"></div>';
-  html += '<div class="feedback" id="spellFb"></div>';
-  html += '<div class="row" style="margin-top:10px">'
-       + '<button class="btn" id="spellCheck">检查 <span class="kbd">Enter</span></button>'
-       + '<span class="hint">Tab 重听 · Esc 标记「完全不会」</span></div>';
   card.innerHTML = html;
 
   $('#spellInput').addEventListener('keydown', e => {
@@ -2110,6 +2230,10 @@ function newSpell(keep){
     }
   });
   $('#spellCheck').addEventListener('click', () => spell.answered ? newSpell() : checkSpell());
+  const replayBtn = $('#spellReplay');
+  if (replayBtn) replayBtn.addEventListener('click', () => speak(w.w));
+  const skipBtn = $('#spellSkip');
+  if (skipBtn) skipBtn.addEventListener('click', () => skipSpell());
   if (spell.mode === 'listen'){
     $('#spellPlay').addEventListener('click', () => speak(w.w));
     if (spell.armed) setTimeout(() => speak(w.w), 250);
@@ -2157,7 +2281,9 @@ function checkSpell(){
   if (ok){
     input.style.borderColor = cssVar('--ok');
     fb.className = 'feedback ok';
-    fb.innerHTML = '✓ 拼对了' + wordCardHtml(w)
+    fb.innerHTML = '<div class="fbline" style="color:var(--ok)">' + ICON_CHECK + ' 拼对了</div>'
+      + spellMetaHtml(w)
+      + '<div class="wi-m" style="margin-top:6px">' + esc(w.m || '（无释义）') + '</div>'
       + '<div class="hintline">3 秒后自动进入下一个（按回车可立即继续）</div>';
     removeRetry(spell, w.id);
     recordAnswer(true);
@@ -2169,58 +2295,95 @@ function checkSpell(){
     const n = S.errors[w.id] ? S.errors[w.id].count : 1;
     input.style.borderColor = cssVar('--bad');
     fb.className = 'feedback bad';
-    fb.innerHTML = '✗ 正确拼写：<strong style="color:var(--ink);font-size:18px;letter-spacing:.5px">' + spellDiff(w.w, val) + '</strong>'
-      + '<div class="hint" style="margin-top:4px;color:var(--mut)">你写的：' + esc(val) + '</div>'
-      + wordCardHtml(w)
+    fb.innerHTML = '<div class="fbline" style="color:var(--bad)">' + ICON_X + ' 不对 · 正确拼写：</div>'
+      + '<div class="fbword">' + spellDiff(w.w, val) + '</div>'
+      + '<div class="hint" style="margin-top:4px">你写的：' + esc(val) + '</div>'
+      + spellMetaHtml(w)
       + '<div class="hintline">这是您第 ' + n + ' 次错误，已记录错题本 · 按回车开始下一个</div>';
     recordAnswer(false);
   }
-  $('#spellCheck').textContent = '下一个';
+  $('#spellCheck').innerHTML = ICON_CHECK + '下一个';
 }
 
 /* ========================================================================
    错题本
    ======================================================================== */
+let wrongSort = 'err';
+let wrongFilter = 'all';
+const ICON_SORT = '<svg class="i" viewBox="0 0 24 24"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg>';
+const ICON_TARGET = '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>';
+const ICON_WAVE = '<svg class="i" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>';
+const ICON_X = '<svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+const ICON_TRASH = '<svg class="i" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V5h6v2"/><path d="M6 7l1 13h10l1-13"/></svg>';
+const ICON_FILTER = '<svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg>';
+const ICON_CHECK = '<svg class="i" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>';
+function wrongLevelMin(r){
+  const arr = [];
+  if ((r.e.r || 0) > 0 && Math.min(r.w.rl || 0, 5) < 5) arr.push(Math.min(r.w.rl || 0, 5));
+  if ((r.e.s || 0) > 0 && Math.min(r.w.sl || 0, 5) < 5) arr.push(Math.min(r.w.sl || 0, 5));
+  return arr.length ? Math.min.apply(null, arr) : 5;
+}
 function renderWrong(){
   renderWrongBadge();
-  const ids = Object.keys(S.errors);
-  const rows = ids.map(id => ({ id, w: S.words.find(x => x.id === id), e: S.errors[id] }))
-                  .filter(r => r.w)
-                  .sort((a,b) => (b.e.count || 0) - (a.e.count || 0));
-  const nR = rows.filter(r => (r.e.r || 0) > 0).length;
-  const nS = rows.filter(r => (r.e.s || 0) > 0).length;
-  $('#wrongStat').textContent = rows.length ? ('形意 ' + nR + ' 个 · 音形 ' + nS + ' 个') : '';
+  const all = Object.keys(S.errors).map(id => ({ id, w: S.words.find(x => x.id === id), e: S.errors[id] }))
+                   .filter(r => r.w);
+  const nR = all.filter(r => (r.e.r || 0) > 0).length;
+  const nS = all.filter(r => (r.e.s || 0) > 0).length;
+  $('#wrongStat').textContent = all.length ? ('错题共 ' + all.length + ' 条 · 形意 ' + nR + ' 个 · 音形 ' + nS + ' 个') : '';
   const bR = $('#btnRetryR'), bS = $('#btnRetryS');
-  if (bR) bR.textContent = '重练形意错题（' + nR + '）';
-  if (bS) bS.textContent = '重练音形错题（' + nS + '）';
-  if (bR) bR.disabled = nR === 0;
-  if (bS) bS.disabled = nS === 0;
+  if (bR){ bR.innerHTML = ICON_TARGET + '重练形意错题（' + nR + '）'; bR.disabled = nR === 0; }
+  if (bS){ bS.innerHTML = ICON_WAVE + '重练音形错题（' + nS + '）'; bS.disabled = nS === 0; }
 
-  if (!rows.length){
+  if (!all.length){
     $('#wrongWrap').innerHTML = '<div class="empty">错题本还是空的。做几道题，错了会自动进来。</div>';
     return;
   }
-  let html = '<table><thead><tr><th>单词</th><th>音标</th><th>词性</th><th>中文</th><th>场景</th><th style="width:120px">错在哪个模式</th><th style="width:60px">总次</th><th style="width:60px"></th></tr></thead><tbody>';
+  let rows = all.slice();
+  if (wrongFilter === 'r') rows = rows.filter(r => (r.e.r || 0) > 0);
+  if (wrongFilter === 's') rows = rows.filter(r => (r.e.s || 0) > 0);
+  rows.sort((a, b) => wrongSort === 'lv'
+    ? (wrongLevelMin(a) - wrongLevelMin(b)) || ((b.e.count || 0) - (a.e.count || 0))
+    : (b.e.count || 0) - (a.e.count || 0));
+
+  const chip = (val, label, n) => '<button class="chip' + (wrongFilter === val ? ' on' : '') + '" data-wf="' + val + '">' + label + ' <b>' + n + '</b></button>';
+  let html = '<div class="listhead"><div class="chips">'
+    + chip('all', '全部', all.length) + chip('r', '形意', nR) + chip('s', '音形', nS)
+    + '</div><button class="filterbtn" id="wrongSortBtn">' + ICON_SORT + (wrongSort === 'err' ? '按照错次排序' : '按照熟练度排序') + '</button></div>';
+  if (!rows.length){
+    $('#wrongWrap').innerHTML = html + '<div class="empty">这个筛选下没有错题。</div>';
+    bindWrongControls();
+    return;
+  }
+  html += '<table><thead><tr><th style="width:20%">单词</th><th style="width:14%">音标</th><th style="width:7%">词性</th><th style="width:23%">中文</th><th style="width:14%">场景</th><th style="width:14%">错在哪个模式</th><th style="width:6%">总次</th><th style="width:4%"></th></tr></thead><tbody>';
   for (const r of rows){
     const tags = [];
     if ((r.e.r || 0) > 0) tags.push('<span class="tag">形意 ' + r.e.r + '</span>');
     if ((r.e.s || 0) > 0) tags.push('<span class="tag pos">音形 ' + r.e.s + '</span>');
+    const lv = [];
+    if ((r.e.r || 0) > 0 && Math.min(r.w.rl || 0, 5) < 5) lv.push('<span class="lv">意' + Math.min(r.w.rl || 0, 5) + '/5</span>');
+    if ((r.e.s || 0) > 0 && Math.min(r.w.sl || 0, 5) < 5) lv.push('<span class="lv">形' + Math.min(r.w.sl || 0, 5) + '/5</span>');
     html += '<tr>'
-      + '<td><strong>' + esc(r.w.w) + '</strong></td>'
+      + '<td><span class="wcell">' + (lv.length ? '<span class="lvtags">' + lv.join('') + '</span>' : '') + '<span class="word">' + esc(r.w.w) + '</span></span></td>'
       + '<td>' + ipaHtml(r.w) + '</td>'
       + '<td class="muted">' + esc(r.w.pos || '—') + '</td>'
       + '<td>' + esc(r.w.m || '—') + aiBadge(r.w) + '</td>'
       + '<td class="muted">' + esc(r.w.cat) + '</td>'
       + '<td>' + (tags.join(' ') || '—') + '</td>'
-      + '<td><span class="badge">' + (r.e.count || 0) + '</span></td>'
-      + '<td><button class="btn" style="padding:3px 8px;font-size:12px" data-rm="' + r.id + '">移除</button></td>'
+      + '<td><span class="badge-n">' + (r.e.count || 0) + '</span></td>'
+      + '<td><button class="del" data-rm="' + r.id + '" title="移除">' + ICON_X + '</button></td>'
       + '</tr>';
   }
   html += '</tbody></table>';
   $('#wrongWrap').innerHTML = html;
+  bindWrongControls();
   $$('#wrongWrap button[data-rm]').forEach(b => b.addEventListener('click', () => {
     delete S.errors[b.dataset.rm]; saveState(); renderWrong(); renderWrongBadge();
   }));
+}
+function bindWrongControls(){
+  $$('#wrongWrap button[data-wf]').forEach(b => b.addEventListener('click', () => { wrongFilter = b.dataset.wf; renderWrong(); }));
+  const sortBtn = $('#wrongSortBtn');
+  if (sortBtn) sortBtn.addEventListener('click', () => { wrongSort = wrongSort === 'err' ? 'lv' : 'err'; renderWrong(); });
 }
 
 /* ========================================================================
@@ -2544,8 +2707,8 @@ let importMode = 'auto';
 function setImportMode(m){
   importMode = (m === 'spell') ? 'spell' : 'auto';
   const auto = importMode === 'auto';
-  $('#modeAuto').classList.toggle('dark', auto);
-  $('#modeSpellOnly').classList.toggle('dark', !auto);
+  $('#modeAuto').classList.toggle('on', auto);
+  $('#modeSpellOnly').classList.toggle('on', !auto);
   $('#bankInput').placeholder = auto
     ? '一行一个：vinegar 醋\n行首加 # 表示同时要考拼写'
     : '一行一个：vinegar 醋\n这里只进音形词库';
@@ -2715,6 +2878,10 @@ $('#btnRetryR').addEventListener('click', () => startPractice('r'));
 $('#btnRetryS').addEventListener('click', () => startPractice('s'));
 $('#recallWrongOnly').addEventListener('click', () => { recall.wrongOnly = false; recall.free = null; newRecall(); });
 $('#spellWrongOnly').addEventListener('click', () => { spell.wrongOnly = false; spell.free = null; newSpell(); });
+$('#bankMasteryBtn').addEventListener('click', () => {
+  bankMastery = bankMastery === 'all' ? 'undone' : (bankMastery === 'undone' ? 'done' : 'all');
+  renderBank();
+});
 $('#recallCat').addEventListener('change', () => {
   recall.wrongOnly = false;
   if (recall.practice && recall.practice.kind === 'review') recall.practice = null;
@@ -2770,9 +2937,12 @@ function skipSpell(){
   if (!spell.free && !spell.practice) grade(w, 's', false);
   const fb = $('#spellFb');
   fb.className = 'feedback bad';
-  fb.innerHTML = '✗ 已标记为「完全不会」 · 正确拼写：<strong style="color:var(--ink);font-size:18px">' + esc(w.w) + '</strong>'
-    + wordCardHtml(w)
+  fb.innerHTML = '<div class="fbline" style="color:var(--bad)">' + ICON_X + ' 已标记为「完全不会」 · 正确拼写：</div>'
+    + '<div class="fbword">' + esc(w.w) + '</div>'
+    + spellMetaHtml(w)
     + '<div class="hintline">已记录错题本 · 按回车开始下一个</div>';
+  const checkBtn = $('#spellCheck');
+  if (checkBtn) checkBtn.innerHTML = ICON_CHECK + '下一个';
   recordAnswer(false);
 }
 
@@ -2842,7 +3012,12 @@ function applyTheme(mode){
   document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
   const b = $('#btnTheme');
   if (b){
-    b.textContent = mode === 'system' ? '◐' : (mode === 'dark' ? '☾' : '☀');
+    const icons = {
+      system: '<svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>',
+      dark: '<svg class="i" viewBox="0 0 24 24"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
+      light: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
+    };
+    b.innerHTML = icons[mode] || icons.system;
     b.title = '主题：' + (mode === 'system' ? '跟随系统' : (mode === 'dark' ? '深色' : '浅色'));
   }
   try { localStorage.setItem(THEME_KEY, mode); } catch(e){}
